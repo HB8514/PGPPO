@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ed2877d7573687f4abd037f0f10fa097
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 112000000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 174067
+  packageName: Car Controller Lite
+  packageVersion: 1.0
+  assetPath: Assets/Azerilo/Car Controller Lite/Scenes/Main/LightingData.asset
+  uploadId: 387742

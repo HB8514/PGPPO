@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: c852af001dae0064e9acaa832f1dadb7
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 174067
+  packageName: Car Controller Lite
+  packageVersion: 1.0
+  assetPath: Assets/Azerilo/Car Controller Lite/Demo Resources/Materials/Prototype
+    Grid/Prototype_512x512_Yellow.mat
+  uploadId: 387742

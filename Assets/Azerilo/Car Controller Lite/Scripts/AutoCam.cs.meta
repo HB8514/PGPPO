@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 52faba64f7c8cb349b9091373ae23044
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 174067
+  packageName: Car Controller Lite
+  packageVersion: 1.0
+  assetPath: Assets/Azerilo/Car Controller Lite/Scripts/AutoCam.cs
+  uploadId: 387742

@@ -1,0 +1,66 @@
+# Unity generated folders (project root)
+/[Ll]ibrary/
+/[Tt]emp/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Oo]bj/
+/[Mm]emoryCaptures/
+/[Uu]serSettings/
+/[Ee]xportedObj/
+/[Rr]ecordings/
+sysinfo.txt
+
+# IDE / operating-system files
+.vscode/
+.vs/
+.idea/
+*.csproj
+*.sln
+*.user
+*.unityproj
+*.suo
+*.tmp
+*.userprefs
+*.pidb
+*.booproj
+.DS_Store
+Thumbs.db
+
+# Python generated files / local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+.env
+.env.*
+*.egg-info/
+dist/
+
+# Generated experiments (root and named log directories)
+/results/
+/ResidualLogs/
+/SlipLogs/
+/PolicyObservationDatasets/
+*.log
+
+# Local-only scratch / backup files
+/이전파일/
+/code/
+/assign.txt
+/Total.py
+/Policy_Duplicates_*.csv
+/Policy_Inventory_*.csv
+/Policy_Observation_Model_Check.csv
+/Policy_Verification_*.csv
+/Uniform_Events_PC3.zip
+
+# Unity Asset Store tools
+/Assets/AssetStoreTools*
+
+# Do not globally ignore .meta, .unity, .prefab, .demo, .onnx or CSV.
+# Some may be required by training or inference; review size, license and
+# sensitivity before staging. Do not stage private datasets or model weights
+# until publication and redistribution are authorized.
